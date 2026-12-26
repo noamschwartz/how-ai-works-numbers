@@ -1,0 +1,2 @@
+exact scan, 100,000 vectors of 640 numbers, one thread: median 15.8 ms per search; times ten for a million: 0.16 s
+keyword score for the query 'XJ-4417': [0.875, 0.182] tokens [['xj', '4417', 'replacement', 'filter'], ['xj', '4471', 'replacement', 'filter']]
